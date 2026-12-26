@@ -61,18 +61,16 @@
             font-size: 0.9rem;
         }
 
-        /* Layout em 2 colunas usando CSS Grid */
         .links-list {
             list-style: none;
             padding: 0;
-            margin: 0;
+            margin: 0 0 40px 0;
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 20px 30px;
             align-items: center;
         }
 
-        /* No celular fica em 1 coluna para nao esmagar o texto */
         @media (max-width: 500px) {
             .links-list {
                 grid-template-columns: 1fr;
@@ -95,6 +93,45 @@
             text-decoration: underline;
         }
 
+        .bio-section {
+            text-align: left;
+            border-top: 1px dashed #333;
+            padding-top: 30px;
+            color: #ccc;
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        .bio-section h2 {
+            color: var(--amarelo);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 1.2rem;
+            margin: 0 0 20px 0;
+            text-align: center;
+        }
+
+        .bio-section p {
+            color: #ccc;
+            font-size: 0.95rem;
+            margin-top: 0;
+            margin-bottom: 20px;
+            white-space: pre-wrap;
+        }
+
+        .img-container {
+            margin: 25px 0;
+            text-align: center;
+        }
+
+        .bio-img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #333;
+            display: block;
+            margin: 0 auto;
+        }
+
         footer {
             color: #555;
             font-size: 0.8rem;
@@ -113,18 +150,27 @@
     </header>
 
     <ul class="links-list">
-        <!-- Linha 1: 1º e 4º -->
-        <li><a href="blog.html">Daily Blog</a></li>
-        <li><a href="https://github.com/pwrate-dev" target="_blank">GitHub / Repositórios</a></li>
-
-        <!-- Linha 2: 2º e 5º -->
-        <li><a href="biografia.html">Sobre / Biografia</a></li>
-        <li><a href="https://livepix.gg/pwrate" target="_blank">Apoiar (LivePix)</a></li>
-
-        <!-- Linha 3: 3º e 6º -->
         <li><a href="https://github.com/pwrate-dev/pwrate-dev.github.io/releases" target="_blank">Baixar SaturvOS.IMG</a></li>
-        <li><a href="radio.html">Rádio</a></li>
+        <li><a href="https://livepix.gg/pwrate" target="_blank">Apoiar (LivePix)</a></li>
     </ul>
+
+    <section class="bio-section">
+        <h2>Sobre &amp; Origem</h2>
+
+        <p>Me chamo João V. Domingos, nascido em 2005. Iniciei o desenvolvimento do SaturvOS no dia 15 de dezembro de 2025. Após um ano inteiro focado em entender o que acontece por baixo do pano no computador — estudando C, Assembly x86 e a arquitetura de baixo nível —, decidi que era hora de construir meu próprio espaço do zero, sem depender das abstrações e do lixo de software moderno.</p>
+
+        <div class="img-container">
+            <img src="saturvos1.png" alt="Registro SaturvOS" class="bio-img">
+        </div>
+
+        <p>Desde sempre tive uma ligação forte com Saturno; ele sempre foi meu maior amigo no universo, junto com o Doke, meu guaxinim amarelo de pelúcia. Nos momentos em que o isolamento pesava, essa combinação de silêncio, código bruto e a presença deles era o que mantinha minha cabeça no lugar.</p>
+
+        <div class="img-container">
+            <img src="pwrat1.png" alt="Doke e Saturno" class="bio-img">
+        </div>
+
+        <p>Programar em 32-bit direto no hardware não é sobre seguir tendências ou criar algo para agradar o mercado. É sobre autonomia real. O SaturvOS é a manifestação de um castelo virtual próprio: uma máquina onde cada instrução existe porque eu quis que ela estivesse ali. Me sinto solitário na maior parte do tempo, mas não tento mascarar isso. Esse isolamento é o combustível necessário para criar algo autêntico, sem precisar vestir nenhuma máscara social medíocre.</p>
+    </section>
 
     <footer>
         SATURVOS // 2026 // PWRAT
